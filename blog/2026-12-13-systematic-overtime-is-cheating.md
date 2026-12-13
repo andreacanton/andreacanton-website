@@ -26,6 +26,52 @@ That's why **systematic overtime is like cheating**. You have a contract to work
 3. If you're a senior or a lead, you set a [bad example](https://andreacanton.dev/blog/lead-by-example/) for the rest of the team.
 4. **You enter a vicious cycle**: you get more tired, work slower, make more mistakes, get less done, and create more rework.
 
+<svg class="diagram" viewBox="64 38 632 444" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vicious Cycle of Systematic Overtime diagram">
+  <defs>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1.5 2 L 8 5 L 1.5 8" class="arrow-muted"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1.5 2 L 8 5 L 1.5 8" class="arrow-accent"/>
+    </marker>
+  </defs>
+  <text x="380" y="260" class="diagram-title">VICIOUS CYCLE</text>
+  <g>
+    <path d="M 476 74 Q 558 78 595 134" class="connector" marker-end="url(#arrow-muted)"/>
+    <path d="M 602 198 Q 626 260 602 322" class="connector" marker-end="url(#arrow-muted)"/>
+    <path d="M 595 386 Q 558 442 478 446" class="connector" marker-end="url(#arrow-muted)"/>
+    <path d="M 284 446 Q 202 442 165 386" class="connector" marker-end="url(#arrow-muted)"/>
+    <path d="M 158 322 Q 134 260 158 198" class="connector" marker-end="url(#arrow-muted)"/>
+    <path d="M 165 134 Q 202 78 282 74" class="connector-accent" marker-end="url(#arrow-accent)"/>
+  </g>
+  <g>
+    <g>
+      <rect x="292" y="50" width="176" height="44" rx="8" class="node-rect-trigger"/>
+      <text x="380" y="72" class="node-label-trigger">Systematic overtime</text>
+    </g>
+    <g>
+      <rect x="507" y="144" width="176" height="44" rx="8" class="node-rect"/>
+      <text x="595" y="166" class="node-label">Get more tired</text>
+    </g>
+    <g>
+      <rect x="507" y="332" width="176" height="44" rx="8" class="node-rect"/>
+      <text x="595" y="354" class="node-label">Work slower</text>
+    </g>
+    <g>
+      <rect x="292" y="426" width="176" height="44" rx="8" class="node-rect"/>
+      <text x="380" y="448" class="node-label">Make more mistakes</text>
+    </g>
+    <g>
+      <rect x="77" y="332" width="176" height="44" rx="8" class="node-rect"/>
+      <text x="165" y="354" class="node-label">Get less done</text>
+    </g>
+    <g>
+      <rect x="77" y="144" width="176" height="44" rx="8" class="node-rect"/>
+      <text x="165" y="166" class="node-label">Create more rework</text>
+    </g>
+  </g>
+</svg>
+
 **Overtime is a tool**, and it has to be used carefully. Above all, it's a tool _for the team_, which means the team should decide together when to use it and define clear boundaries.
 
 Next time you feel overwhelmed by your workload:
