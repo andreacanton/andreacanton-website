@@ -22,6 +22,65 @@ In my career, I've met many seniors and leads who do systematically work overtim
 That's why **systematic overtime is like cheating**. You have a contract to work 40 hours a week across 5 days; if you regularly add 2 or 3 extra hours every week, you're doing something even worse than cheating:
 
 1. You **devalue** your work and your colleagues' work.
+
+<svg class="diagram" viewBox="24 20 712 414" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Devaluation Effect: How unpaid overtime shifts team expectations and cuts your effective pay">
+  <defs>
+    <marker id="arrow-deval" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1.5 2 L 8 5 L 1.5 8" class="arrow-accent"/>
+    </marker>
+  </defs>
+  <g>
+    <text x="36" y="38" class="diagram-eyebrow">THE DEVALUATION EFFECT</text>
+    <text x="36" y="60" class="diagram-subtitle">How +3h/week of unpaid overtime shifts the baseline and cuts your pay</text>
+  </g>
+  <g>
+    <line x1="548" y1="90" x2="548" y2="202" class="diagram-guide"/>
+    <line x1="584" y1="90" x2="584" y2="202" class="diagram-guide-accent"/>
+    <text x="542" y="100" text-anchor="end" class="diagram-guide-label">40h contract</text>
+    <text x="590" y="100" text-anchor="start" class="diagram-guide-label-accent">New expected baseline</text>
+    <text x="36" y="128" class="diagram-row-label">Colleague (Contract)</text>
+    <rect x="200" y="114" width="348" height="28" rx="4" class="diagram-bar"/>
+    <text x="538" y="128" text-anchor="end" class="diagram-bar-text">40h/wk · 160h/mo</text>
+    <text x="36" y="168" class="diagram-row-label">You (+3h/wk unpaid)</text>
+    <rect x="200" y="154" width="348" height="28" rx="4" class="diagram-bar"/>
+    <text x="538" y="168" text-anchor="end" class="diagram-bar-text">40h/wk</text>
+    <rect x="548" y="154" width="36" height="28" rx="4" class="diagram-bar-accent"/>
+    <text x="566" y="168" class="diagram-bar-text-accent">+3h</text>
+    <text x="594" y="168" text-anchor="start" class="diagram-bar-text">43h/wk · 172h/mo</text>
+    <line x1="552" y1="196" x2="579" y2="196" class="connector-accent" stroke-width="1.25" marker-end="url(#arrow-deval)"/>
+  </g>
+  <line x1="36" y1="222" x2="724" y2="222" class="diagram-divider"/>
+  <g>
+    <text x="36" y="248" class="diagram-eyebrow">THE HIDDEN PAY CUT (EXAMPLE: €3,200 / MO)</text>
+    <g>
+      <rect x="36" y="264" width="290" height="132" rx="8" class="diagram-box"/>
+      <text x="54" y="286" class="diagram-box-header">Contract — 160h/mo</text>
+      <line x1="54" y1="302" x2="308" y2="302" class="diagram-divider"/>
+      <text x="54" y="328" class="diagram-metric-label">Hourly rate</text>
+      <text x="308" y="328" class="diagram-metric-value">€20.00 / h</text>
+      <text x="54" y="364" class="diagram-metric-label">Monthly value (160h)</text>
+      <text x="308" y="364" class="diagram-metric-value">€3,200 / mo</text>
+    </g>
+    <g>
+      <text x="380" y="316" text-anchor="middle" class="diagram-guide-label-accent">+12h/mo unpaid</text>
+      <line x1="340" y1="330" x2="416" y2="330" class="connector-accent" marker-end="url(#arrow-deval)"/>
+    </g>
+    <g>
+      <rect x="434" y="264" width="290" height="132" rx="8" class="diagram-box-accent"/>
+      <text x="452" y="286" class="diagram-box-header-accent">Actual — 172h/mo</text>
+      <line x1="452" y1="302" x2="706" y2="302" class="diagram-divider"/>
+      <text x="452" y="328" class="diagram-metric-label">Hourly rate</text>
+      <text x="662" y="328" class="diagram-metric-value">€18.60 / h</text>
+      <rect x="670" y="318" width="36" height="20" rx="4" class="diagram-badge"/>
+      <text x="688" y="328" class="diagram-badge-text">-7%</text>
+      <text x="452" y="362" class="diagram-metric-label">Effective value (160h)</text>
+      <text x="706" y="362" class="diagram-metric-value">€2,977 / mo*</text>
+      <text x="706" y="381" class="diagram-metric-delta">−€223 / mo</text>
+    </g>
+    <text x="36" y="420" class="diagram-footnote">*Effective value of your 160 contracted hours at the lower hourly rate (−€2,676 / year).</text>
+  </g>
+</svg>
+
 2. Those extra hours are **lower quality** than the first eight.
 3. If you're a senior or a lead, you set a [bad example](https://andreacanton.dev/blog/lead-by-example/) for the rest of the team.
 4. **You enter a vicious cycle**: you get more tired, work slower, make more mistakes, get less done, and create more rework.
