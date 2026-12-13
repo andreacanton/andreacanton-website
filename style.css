@@ -136,7 +136,8 @@ p {
 }
 
 ul, ol {
-  padding: 20px 40px;
+  padding: 0 40px;
+  margin-bottom: 1.5em;
 }
 
 blockquote {
@@ -289,6 +290,7 @@ svg {
     justify-content: center;
     align-items: center;
     padding: 0;
+    margin: 0;
 
     li {
       margin: 0 15px;
@@ -509,6 +511,7 @@ body > footer {
 
   ol {
     padding: 0;
+    margin: 0;
     list-style-position: inside;
   }
 
