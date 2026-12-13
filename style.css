@@ -136,7 +136,9 @@ p {
 }
 
 ul, ol {
-  padding: 20px 40px;
+  padding: 0 40px;
+  margin-bottom: 1.5em;
+  line-height: 1.7;
 }
 
 blockquote {
@@ -204,7 +206,7 @@ svg {
     position: absolute;
     top: 0;
     left: 0;
-    transition: all 120ms ease-in-out;
+    transition: opacity 120ms ease-in-out;
   }
 
   .mastodon-black { opacity: 1; }
@@ -289,6 +291,7 @@ svg {
     justify-content: center;
     align-items: center;
     padding: 0;
+    margin: 0;
 
     li {
       margin: 0 15px;
@@ -298,7 +301,7 @@ svg {
 
         span { display: none; }
 
-        svg .logo { transition: 120ms ease-in-out 0s; }
+        svg .logo { transition: fill 120ms ease-in-out 0s; }
       }
     }
   }
@@ -471,6 +474,10 @@ body > footer {
     padding: 20px;
   }
 
+  main > :is(ul, ol) li + li {
+    margin-top: 0.5em;
+  }
+
   main > footer {
     font-family: monospace;
     margin-top: 3em;
@@ -509,6 +516,7 @@ body > footer {
 
   ol {
     padding: 0;
+    margin: 0;
     list-style-position: inside;
   }
 
