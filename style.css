@@ -20,6 +20,16 @@
   --tok-number: #b45309;
   --tok-keyword: #a626a4;
   --tok-call: #1d6fb8;
+
+  --diagram-title: #6b7280;
+  --diagram-node-bg: #f8f9fa;
+  --diagram-node-border: #d1d5db;
+  --diagram-node-text: #373737;
+  --diagram-trigger-bg: #fef2f2;
+  --diagram-trigger-border: #d64550;
+  --diagram-trigger-text: #1f2937;
+  --diagram-connector: #9ca3af;
+  --diagram-accent: #d64550;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -37,6 +47,16 @@
     --tok-number: #f2b263;
     --tok-keyword: #d7a3f5;
     --tok-call: #79b8ff;
+
+    --diagram-title: #8b949e;
+    --diagram-node-bg: #15181e;
+    --diagram-node-border: #2a2f3a;
+    --diagram-node-text: #d1d5db;
+    --diagram-trigger-bg: #18161a;
+    --diagram-trigger-border: #e06c75;
+    --diagram-trigger-text: #f9fafb;
+    --diagram-connector: #6b7280;
+    --diagram-accent: #e06c75;
   }
 }
 
@@ -54,6 +74,16 @@
   --tok-number: #f2b263;
   --tok-keyword: #d7a3f5;
   --tok-call: #79b8ff;
+
+  --diagram-title: #8b949e;
+  --diagram-node-bg: #15181e;
+  --diagram-node-border: #2a2f3a;
+  --diagram-node-text: #d1d5db;
+  --diagram-trigger-bg: #18161a;
+  --diagram-trigger-border: #e06c75;
+  --diagram-trigger-text: #f9fafb;
+  --diagram-connector: #6b7280;
+  --diagram-accent: #e06c75;
 }
 
 * {
@@ -189,6 +219,86 @@ pre code {
 svg {
   width: 30px;
   height: 30px;
+}
+
+/* diagrams */
+svg.diagram {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 2em 0;
+
+  .diagram-title {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    fill: var(--diagram-title);
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
+
+  .node-rect {
+    fill: var(--diagram-node-bg);
+    stroke: var(--diagram-node-border);
+    stroke-width: 1;
+  }
+
+  .node-rect-trigger {
+    fill: var(--diagram-trigger-bg);
+    stroke: var(--diagram-trigger-border);
+    stroke-width: 1;
+  }
+
+  .node-label,
+  .node-label-trigger {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 13.5px;
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
+
+  .node-label {
+    font-weight: 400;
+    fill: var(--diagram-node-text);
+  }
+
+  .node-label-trigger {
+    font-weight: 500;
+    fill: var(--diagram-trigger-text);
+  }
+
+  .connector {
+    fill: none;
+    stroke: var(--diagram-connector);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+  }
+
+  .connector-accent {
+    fill: none;
+    stroke: var(--diagram-accent);
+    stroke-opacity: 0.85;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+  }
+
+  .arrow-muted {
+    fill: none;
+    stroke: var(--diagram-connector);
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .arrow-accent {
+    fill: none;
+    stroke: var(--diagram-accent);
+    stroke-opacity: 0.85;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
 }
 
 .logo {
